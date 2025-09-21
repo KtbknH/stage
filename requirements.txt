@@ -1,0 +1,7 @@
+pandas 
+PyQt5 
+fpdf
+seaborn
+matplotlib
+pyyaml 
+numpy
